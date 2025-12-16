@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Apresentacao", "Apresentacao", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{66A352E1-4867-4FB1-A13E-F85FBDCC9743}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Dominio", "Dominio", "{ADFF689F-4C0B-4586-8E97-F742EED90600}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrestrutura", "Infrestrutura", "{ECD9EB26-30D1-4C28-BF54-C53CC4C3147F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dominio", "Dominio\Dominio.csproj", "{4808271B-5DB5-4BB9-BA0B-9F811A1D7171}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrestrutura", "Infrestrutura\Infrestrutura.csproj", "{C7963241-8781-48A1-AA5B-1525663E0257}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4808271B-5DB5-4BB9-BA0B-9F811A1D7171}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4808271B-5DB5-4BB9-BA0B-9F811A1D7171}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4808271B-5DB5-4BB9-BA0B-9F811A1D7171}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4808271B-5DB5-4BB9-BA0B-9F811A1D7171}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7963241-8781-48A1-AA5B-1525663E0257}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7963241-8781-48A1-AA5B-1525663E0257}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7963241-8781-48A1-AA5B-1525663E0257}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7963241-8781-48A1-AA5B-1525663E0257}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4808271B-5DB5-4BB9-BA0B-9F811A1D7171} = {ADFF689F-4C0B-4586-8E97-F742EED90600}
+		{C7963241-8781-48A1-AA5B-1525663E0257} = {ECD9EB26-30D1-4C28-BF54-C53CC4C3147F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD03C44D-F298-4444-B6DF-089C0E9901BE}
+	EndGlobalSection
+EndGlobal
